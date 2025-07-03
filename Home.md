@@ -22,8 +22,6 @@
 2. Extract the files.
 3. Run `RetroNova.exe` (Windows) or `./retronova` (Mac/Linux).
 
-![Install GIF Placeholder](https://media.giphy.com/media/HVlhkR7H5aYUE/giphy.gif)
-
 ---
 
 ## 🧰 Usage

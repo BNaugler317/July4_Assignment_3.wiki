@@ -42,7 +42,7 @@ See [About](./About) for contribution rules.
 
 ## 🙌 Credits
 
-Created by: **Jane Programmer**, **Pixel Pete**, and the RetroNova Dev Team
+Created by: **Brandon Naugler**, **Pixel Pete**, and the RetroNova Dev Team
 
 ---
 

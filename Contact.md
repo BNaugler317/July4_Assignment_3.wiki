@@ -17,5 +17,5 @@ Have questions, feedback, or want to contribute? We'd love to hear from you!
 ---
 
 ## 📧 Project Owner
-**Jane Programmer**  
-Email: janeprogrammer@example.com
+**Brandon Naugler**  
+Email: Brandon.notmyrealemail.com
